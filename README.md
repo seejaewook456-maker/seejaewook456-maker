@@ -16,7 +16,7 @@ LLM을 활용한 웹서비스 개발을 공부하고 있습니다.
 
 ### Languages
 
-![Languages](https://skillicons.dev/icons?i=java,python,js,ts,c)
+![Languages](https://skillicons.dev/icons?i=java,python,js,ts)
 
 ### Frontend
 
