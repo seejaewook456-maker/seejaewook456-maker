@@ -125,8 +125,6 @@ AI를 활용하여 효율적으로 집필할 수 있도록 지원하는 서비�
 
 <div align="center">
 
-![Visitor Count](https://komarev.com/ghpvc/?username=seejaewook456-maker&color=2563EB&style=flat-square&label=Profile+Views)
-
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:3B82F6&height=120&section=footer)
 
 </div>
