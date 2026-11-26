@@ -1,7 +1,7 @@
 
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:3B82F6&height=220&section=header&text=JAEWOOK%20SI&fontSize=50&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Application%20%26%20Web%20Developer&descSize=18&descAlignY=58)
+![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=JAEWOOK%20SI&fontSize=50&fontColor=FFFFFF)
 
 ### 👋 About Me
 
